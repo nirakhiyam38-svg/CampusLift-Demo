@@ -1,0 +1,3 @@
+# studentId|name|department|phone|email
+2026001|Rahim Uddin|CSE|01711000001|rahim@example.com
+2026002|Nusrat Jahan|SWE|01811000002|nusrat@example.com
