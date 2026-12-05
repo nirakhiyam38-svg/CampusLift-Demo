@@ -1,1 +1,0 @@
-# userId|rideId|role|outcome|from|to|date|time|fare|recordedAt
